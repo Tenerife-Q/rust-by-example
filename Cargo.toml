@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+members = [
+    "01_hello_world",
+    "02_primitives",
+    "03_custom_types",
+    "04_variable_bindings",
+    "05_types",
+    "06_conversion",
+    "07_expressions",
+    "08_flow_control",
+    "09_functions",
+    "10_modules",
+    "11_crates",
+    "12_cargo",
+    "13_attributes",
+    "14_generics",
+    "15_scoping_rules",
+    "16_traits",
+    "17_macros",
+    "18_error_handling",
+    "19_std_library_types",
+    "20_std_misc",
+    "21_testing",
+    "22_unsafe_operations",
+    "23_compatibility",
+    "24_meta",
+]
