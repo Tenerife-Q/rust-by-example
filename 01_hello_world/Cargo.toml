@@ -1,5 +1,5 @@
 [package]
-name = "01_hello_world"
+name = "ch01_hello_world"
 version = "0.1.0"
 edition = "2021"
 

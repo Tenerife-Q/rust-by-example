@@ -1,5 +1,5 @@
 [package]
-name = "04_variable_bindings"
+name = "ch04_variable_bindings"
 version = "0.1.0"
 edition = "2021"
 

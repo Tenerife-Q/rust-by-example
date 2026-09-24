@@ -1,5 +1,5 @@
 [package]
-name = "17_macros"
+name = "ch17_macros"
 version = "0.1.0"
 edition = "2021"
 

@@ -1,5 +1,5 @@
 [package]
-name = "16_traits"
+name = "ch16_traits"
 version = "0.1.0"
 edition = "2021"
 

@@ -1,5 +1,5 @@
 [package]
-name = "11_crates"
+name = "ch11_crates"
 version = "0.1.0"
 edition = "2021"
 

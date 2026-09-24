@@ -1,5 +1,5 @@
 [package]
-name = "06_conversion"
+name = "ch06_conversion"
 version = "0.1.0"
 edition = "2021"
 

@@ -1,5 +1,5 @@
 [package]
-name = "22_unsafe_operations"
+name = "ch22_unsafe_operations"
 version = "0.1.0"
 edition = "2021"
 

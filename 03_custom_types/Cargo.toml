@@ -1,5 +1,5 @@
 [package]
-name = "03_custom_types"
+name = "ch03_custom_types"
 version = "0.1.0"
 edition = "2021"
 

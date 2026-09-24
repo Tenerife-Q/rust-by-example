@@ -1,5 +1,5 @@
 [package]
-name = "02_primitives"
+name = "ch02_primitives"
 version = "0.1.0"
 edition = "2021"
 

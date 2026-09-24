@@ -1,5 +1,5 @@
 [package]
-name = "07_expressions"
+name = "ch07_expressions"
 version = "0.1.0"
 edition = "2021"
 

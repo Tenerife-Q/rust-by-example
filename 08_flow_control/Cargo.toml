@@ -1,5 +1,5 @@
 [package]
-name = "08_flow_control"
+name = "ch08_flow_control"
 version = "0.1.0"
 edition = "2021"
 
