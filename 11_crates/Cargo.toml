@@ -3,4 +3,8 @@ name = "ch11_crates"
 version = "0.1.0"
 edition = "2021"
 
-[dependencies]
+# 显式指定库 (Library) 的目标属性
+[lib]
+name = "rary"          # 导出的 Crate 库名称，外部通过 `use rary::...` 导入
+path = "src/lib.rs"    # 库的根文件路径
+crate-type = ["rlib"]  # 指定编译产物类型为 Rust 静态库 (.rlib)
