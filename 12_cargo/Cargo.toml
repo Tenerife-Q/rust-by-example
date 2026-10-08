@@ -2,5 +2,21 @@
 name = "ch12_cargo"
 version = "0.1.0"
 edition = "2021"
+authors = ["your_name <your_email@example.com>"] # 作者信息清单
 
+# 定义该 Package 的默认库 (用于后续 12.3 节的单元测试与集成测试演示)
+[lib]
+name = "ch12_cargo_lib"
+path = "src/lib.rs"
+
+# 第三方与本地依赖配置 (12.1 节的核心)
 [dependencies]
+# 1. 来自 crates.io 官方注册表的第三方库 (声明版本号)
+# 注：官方 Example 提及了 clap 2.27.1，这里我们保持教程的原汁原味
+clap = "2.27.1" 
+
+# 2. 来自 Git 远程仓库的依赖
+# rand = { git = "https://github.com/rust-lang-nursery/rand" }
+
+# 3. 来自本地文件系统路径的依赖 (用于多 Package/Crate 协作)
+# ch11_crates = { path = "../11_crates" }
