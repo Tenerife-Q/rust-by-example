@@ -33,6 +33,7 @@ where
 // 1. `factor: i32`                  : 工厂函数的入参（局部变量）
 // 2. `-> impl Fn(i32) -> i32`       : 声明返回一个实现了 Fn(i32) -> i32 接口的匿名闭包结构体
 // 3. `move |x| x * factor`          : 必须使用 `move`！将 factor 的所有权移入闭包结构体，脱离当前函数栈帧
+// 如果不move，闭包内部的factor将会引用当前函数栈帧的局部变量，函数返回后栈帧被销毁，factor就悬垂了。
 fn create_multiplier(factor: i32) -> impl Fn(i32) -> i32 {
     move |x| x * factor
 }
