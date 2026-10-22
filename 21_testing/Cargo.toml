@@ -3,4 +3,11 @@ name = "ch21_testing"
 version = "0.1.0"
 edition = "2021"
 
+# 生产环境的标准依赖项（此处为空，保持产物纯净）
 [dependencies]
+
+# 【底层执行流程解密：构建图动态裁剪】
+# 如下依赖仅当 Cargo 构建引擎接收到 `--test`、`--bench` 或 `--example` 参数时，
+# 才会被纳入 crate 依赖树并执行下载编译。
+[dev-dependencies]
+pretty_assertions = "1.4.0"
